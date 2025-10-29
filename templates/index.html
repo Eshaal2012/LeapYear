@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Leap Year Checker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e6f2ff;
+            text-align: center;
+            padding: 50px;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+            margin: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #0077cc;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .result {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Leap Year Checker</h1>
+    <form method="POST">
+        <label>Enter a Year:</label><br>
+        <input type="number" name="year" required><br>
+        <button type="submit">Check</button>
+    </form>
+    {% if result %}
+        <div class="result">
+            <p>{{ result }}</p>
+        </div>
+    {% endif %}
+</body>
+</html>
